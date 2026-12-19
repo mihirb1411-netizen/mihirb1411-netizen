@@ -66,6 +66,66 @@ Currently, I'm focused on building projects that combine **AI, finance, analytic
 
 ---
 
+# 🆕 Recent Projects
+
+## 🔁 SecondLook — Credit Risk & Lending Decision Engine
+
+> **"Don't reject. Restructure."**
+
+Most credit models stop at approve or reject. SecondLook asks a better question: for an applicant who would be declined, is there a loan structure that makes the deal work for both sides?
+
+- Credit risk modelling on the public Lending Club loan dataset
+- Restructuring engine that proposes alternative loan terms instead of a flat rejection
+- Profit logic to compare the restructured offer against a decline
+- Validation checks and a Streamlit app to explore decisions
+
+**Tech:** `Python` `Machine Learning` `Credit Risk` `Streamlit` `FinTech`
+
+---
+
+## 🛍️ Customer360 — Customer Segmentation & Retention Analytics
+
+**[View the repository →](https://github.com/mihirb1411-netizen/Customer360-Retail-Analytics)**
+
+An end-to-end analytics project framed as a real engagement for a UK e-commerce retailer, built on the UCI Online Retail II dataset.
+
+- Data cleaning and exploratory analysis
+- RFM customer segmentation
+- Cohort retention analysis
+- Advanced analytics and a SQL analysis layer with validation checks
+- Dashboard and recommendations for the business
+
+**Tech:** `Python` `SQL` `Pandas` `Google Colab` `Data Analytics`
+
+---
+
+## 🏢 LEASEIQ — Commercial Lease Pricing Intelligence
+
+> **"Know what a property should cost."**
+
+A prototype that estimates a fair rent for a commercial property in Pune and shows the room for negotiation.
+
+- Pricing engine that adjusts for location, grade, age, furnishing, parking and lease term
+- Competitor comparison and a scenario simulator
+- Negotiation range for the asking rent
+- Demo built on seeded Pune data (Baner)
+
+**Tech:** `Pricing Analytics` `Prototype` `Real Estate` `Business Strategy`
+
+---
+
+## 🔎 CostLens — Supplier Price Change Detector
+
+A procurement-intelligence prototype for SMEs that spots when supplier prices move and points to alternatives.
+
+- Overview, alerts, suppliers, imports, alternatives and reports views
+- Demo with sample supplier data from a food business
+- Built for a business analysis project
+
+**Tech:** `Prototype` `Procurement Analytics` `Business Analysis`
+
+---
+
 # 🚀 Featured Projects
 
 ## 🤖 ShopSphere — AICV TabTransformer
@@ -92,20 +152,18 @@ The project combines:
 
 ---
 
-## 🧠 NLP — Sentiment Analysis
+## 🧠 NLP — English–Hinglish Sentiment Analysis
 
-A Natural Language Processing project focused on extracting sentiment and patterns from textual data.
+A Natural Language Processing project on code-mixed English–Hinglish text, using the SentiMix dataset.
 
 ### Work includes
 
-- Text preprocessing
-- Tokenization
-- Feature extraction
-- Sentiment classification
-- Model evaluation
-- Exploratory analysis
+- Text preprocessing and feature extraction
+- TF-IDF + Logistic Regression baseline (macro-F1 of 0.617 on an 80/20 split)
+- Transformer-based comparison with MuRIL (in progress)
+- Model evaluation and error analysis
 
-**Tech:** `Python` `Jupyter Notebook` `NLP` `Machine Learning`
+**Tech:** `Python` `Google Colab` `NLP` `Machine Learning`
 
 ---
 
